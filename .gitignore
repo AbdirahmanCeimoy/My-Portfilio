@@ -30,4 +30,4 @@ next-env.d.ts
 /public/images/E-Commerce Website_files/
 
 # Ignore large .download files
-*.download
+*.download.claude/
