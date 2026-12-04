@@ -2,17 +2,16 @@ import type React from "react"
 import type { Metadata } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
+import { SITE_URL } from "../lib/site-config"
 import "./globals.css"
 
 const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
-const SITE_URL = "https://abdirahman-ceymoy.vercel.app"
-
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Abdirahman Ceymoy | Software Developer",
+    default: "Abdirahman Ceymoy | Software Developer (Backend-Focused)",
     template: "%s | Abdirahman Ceymoy",
   },
   description:
@@ -28,7 +27,7 @@ export const metadata: Metadata = {
     type: "profile",
     url: SITE_URL,
     siteName: "Abdirahman Ceymoy",
-    title: "Abdirahman Ceymoy | Software Developer",
+    title: "Abdirahman Ceymoy | Software Developer (Backend-Focused)",
     description:
       "Portfolio of Abdirahman Bashir Abdullahi, professionally known as Abdirahman Ceymoy. Backend-focused software developer based in Mogadishu, Somalia.",
     locale: "en_US",
@@ -41,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Abdirahman Ceymoy | Software Developer",
+    title: "Abdirahman Ceymoy | Software Developer (Backend-Focused)",
     description:
       "Official portfolio of Abdirahman Bashir Abdullahi, also known as Abdirahman Ceymoy.",
     images: ["/images/maan.jpg"],
@@ -75,7 +74,7 @@ export default function RootLayout({
     alternateName: ["Abdirahman Ceymoy", "Ceymoy"],
     url: SITE_URL,
     image: `${SITE_URL}/images/maan.jpg`,
-    jobTitle: "Software Developer",
+    jobTitle: "Software Developer (Backend-Focused)",
     description:
       "Backend-focused software developer from Mogadishu, Somalia, working with web technologies and machine learning.",
     address: {
@@ -112,7 +111,7 @@ export default function RootLayout({
     "@type": "ProfilePage",
     "@id": `${SITE_URL}/#profilepage`,
     url: SITE_URL,
-    name: "Abdirahman Ceymoy | Software Developer",
+    name: "Abdirahman Ceymoy | Software Developer (Backend-Focused)",
     mainEntity: { "@id": `${SITE_URL}/#person` },
   }
 
